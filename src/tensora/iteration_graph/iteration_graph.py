@@ -24,7 +24,8 @@ class IterationGraph:
 
     @abstractmethod
     def exhaust_tensor(self, tensor: TensorLeaf) -> IterationGraph:
-        raise NotImplementedError()
+        """TODO: Implement this function"""
+        pass
 
     @abstractmethod
     def is_sparse_output(self) -> bool:
