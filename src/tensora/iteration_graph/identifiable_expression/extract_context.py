@@ -42,7 +42,8 @@ class Context:
 
 @singledispatch
 def extract_context(self: ast.Expression, index: str) -> Context:
-    raise NotImplementedError(f"extract_context not implemented for {type(self)}: {self}")
+    """TODO: Implement this function"""
+    return Context(is_sparse=False)
 
 
 @extract_context.register(ast.Literal)
