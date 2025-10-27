@@ -61,12 +61,11 @@ def tensora(
             typer.echo(f"Failed to parse assignment:\n{error}", err=True)
             raise typer.Exit(1)
         case Success(sugar):
-            sugar = sugar
+            pass
 
     # Parse formats
     parsed_formats = {}
     for target_format_string in target_format_strings:
-        split_format = target_format_string.split(":")
         if len(split_format) != 2:
             typer.echo(
                 f"Format must be of the form 'target:format_string': {target_format_string}",
@@ -85,7 +84,7 @@ def tensora(
                 typer.echo(f"Failed to parse format:\n{error}", err=True)
                 typer.Exit(1)
             case Success(format):
-                parsed_formats[target] = format
+                pass
 
     # Fill in missing formats with dense formats
     # Use the order of variable_orders to determine the parameter order
