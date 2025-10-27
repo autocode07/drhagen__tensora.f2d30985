@@ -65,7 +65,8 @@ def ir_to_c_expression(self: Expression) -> str:
 
 @ir_to_c_expression.register(Variable)
 def ir_to_c_variable(self: Variable) -> str:
-    return self.name
+    """TODO: Implement this function"""
+    return self.name.name
 
 
 @ir_to_c_expression.register(AttributeAccess)
