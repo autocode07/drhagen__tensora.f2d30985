@@ -120,13 +120,6 @@ def peephole_add(self: Add) -> Expression:
     left = peephole_expression(self.left)
     right = peephole_expression(self.right)
 
-    if left == IntegerLiteral(0) or left == FloatLiteral(0.0):
-        return right
-    elif right == IntegerLiteral(0) or right == FloatLiteral(0.0):
-        return left
-    else:
-        return Add(left, right)
-
 
 @peephole_expression.register(Subtract)
 def peephole_subtract(self: Subtract) -> Expression:
